@@ -1,3 +1,11 @@
+/*
+ * Name: Dakota Appl
+ * KUID: 3175599
+ * Description: Implements a simple calculator that does addition and subtraction for strings
+ * Date Created: 11-2-25
+ * Outside Sources: Microsoft Copilot for conceptual and coding fixes
+ */
+
 #include <iostream> //include input-output capabilities
 #include <fstream>  //include file stream capabilities
 #include <sstream>  //include string stream capabilities
@@ -201,4 +209,5 @@ int main() {
     }
 
     return 0;
+
 }
